@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.rag/
+Local-Model/
+.streamlit/secrets.toml

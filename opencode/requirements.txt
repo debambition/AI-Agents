@@ -1,0 +1,8 @@
+streamlit>=1.40,<2
+databricks-sql-connector>=4.0,<5
+databricks-sdk>=0.40,<1
+openai>=1.60,<3
+python-dotenv>=1.0,<2
+sqlglot>=26,<31
+pandas>=2.2,<3
+pytest>=8,<10
